@@ -1,0 +1,34 @@
+name: Fontes de dados
+
+# Checks every day that the IMA and Open-Meteo formats are still the expected ones.
+on:
+  schedule:
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - id: run
+        run: pnpm check-sources
+        continue-on-error: true
+      - name: Abre uma issue se algo mudou
+        if: steps.run.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Fonte de dados mudou ou saiu do ar ($(date +%F))" \
+            --body "O conferidor diário falhou. Veja a execução: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          exit 1

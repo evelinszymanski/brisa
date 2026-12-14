@@ -1,0 +1,8 @@
+pnpm-lock.yaml
+tests/fixtures/
+docs/
+.next/
+
+# dados gerados por scripts (JSON.stringify)
+data/
+public/maplibre/

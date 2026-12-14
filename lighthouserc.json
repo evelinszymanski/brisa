@@ -1,0 +1,23 @@
+{
+  "ci": {
+    "collect": {
+      "startServerCommand": "pnpm start --port 3200",
+      "startServerReadyPattern": "Ready",
+      "url": [
+        "http://localhost:3200/pt",
+        "http://localhost:3200/pt/praias/joaquina",
+        "http://localhost:3200/pt/lagoas/lagoa-da-conceicao"
+      ],
+      "numberOfRuns": 1,
+      "settings": { "preset": "desktop" }
+    },
+    "assert": {
+      "assertions": {
+        "categories:performance": ["warn", { "minScore": 0.95 }],
+        "categories:accessibility": ["error", { "minScore": 0.95 }],
+        "categories:best-practices": ["warn", { "minScore": 0.95 }],
+        "categories:seo": ["error", { "minScore": 0.95 }]
+      }
+    }
+  }
+}

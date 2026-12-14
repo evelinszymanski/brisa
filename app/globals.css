@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+/*
+ * Brisa design tokens. Contrast ratios checked (WCAG 2.2 AA):
+ * ocean-900/sand-50 13.9 · ocean-600/sand-50 5.5 · slate-500/sand-50 5.5 · coral-700/sand-50 5.1
+ * Badges: good-fg/good-bg 7.5 · mixed-fg/mixed-bg 6.2 · bad-fg/bad-bg 6.5 · neutral-fg/white 8.2
+ */
+@theme {
+  --color-sand-50: #fbf7ef;
+  --color-sand-200: #efe6d2;
+  --color-sand-300: #d9cdb3;
+  --color-ocean-900: #0b2a3c;
+  --color-ocean-700: #0b4f77;
+  --color-ocean-600: #0e6a9e;
+  --color-ocean-100: #e3f0f8;
+  --color-ocean-50: #eef6fb;
+  --color-foam: #ffffff;
+  --color-sun-400: #f6b93b;
+  --color-coral-700: #b5471b;
+  --color-slate-500: #5b6670;
+
+  /* Water status: always an icon (✓ ✕ –) plus text, never color alone */
+  --color-good-bg: #e3f0f8;
+  --color-good-fg: #0b4f77;
+  --color-mixed-bg: #fff1d6;
+  --color-mixed-fg: #8a4a00;
+  --color-bad-bg: #fbe6dc;
+  --color-bad-fg: #8f3512;
+  --color-neutral-fg: #46505a;
+
+  /* UV scale (WHO bands) */
+  --color-uv-low: #5db84a;
+  --color-uv-moderate: #f2d31b;
+  --color-uv-high: #f28a1e;
+  --color-uv-very-high: #d8303a;
+  --color-uv-extreme: #7b55c8;
+
+  /* Home hero (sand) */
+  --color-hero-top: #fbf4e9;
+  --color-hero-mid: #f3e2cb;
+  --color-hero-bottom: #e6cba6;
+
+  /* 17 px base */
+  --text-base: 1.0625rem;
+  --text-base--line-height: 1.5;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-sand-50 font-sans text-base text-ocean-900 antialiased;
+  }
+  a {
+    @apply text-ocean-600 hover:text-ocean-700;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-ocean-900);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 6px var(--color-sun-400);
+  }
+}
+
+@utility num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Map markers (buttons created by MapLibre): pointer cursor, highlight and name on hover. */
+.brisa-pin {
+  position: relative;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: var(--pin);
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.4);
+  cursor: pointer;
+}
+.brisa-pin:hover,
+.brisa-pin:focus-visible {
+  transform: scale(1.25);
+  z-index: 2;
+}
+.brisa-pin-label {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  translate: -50% 2px;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: #fff;
+  color: #0b2a3c;
+  font: 600 12px/1.3 var(--font-sans, system-ui);
+  white-space: nowrap;
+  pointer-events: none;
+}
+[data-labels] .brisa-pin-label,
+.brisa-pin:hover .brisa-pin-label,
+.brisa-pin:focus-visible .brisa-pin-label {
+  display: block;
+}
+
+/* Sampling points on the lagoon map: the selected one is larger with a dark ring. */
+.brisa-pt {
+  display: flex;
+  width: 30px;
+  height: 30px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: var(--pin);
+  box-shadow: 0 2px 6px rgb(11 42 60 / 0.35);
+  cursor: pointer;
+}
+.brisa-pt[data-selected] {
+  width: 38px;
+  height: 38px;
+  border-color: #0b2a3c;
+  z-index: 2;
+}
+
+/* Thin, discreet horizontal scrollbar (no end arrows). */
+.brisa-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+.brisa-scroll::-webkit-scrollbar-button {
+  display: none;
+}
+.brisa-scroll::-webkit-scrollbar-track {
+  background: #efe6d2;
+  border-radius: 999px;
+}
+.brisa-scroll::-webkit-scrollbar-thumb {
+  background: #0e6a9e;
+  border-radius: 999px;
+}

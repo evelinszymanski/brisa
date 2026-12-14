@@ -1,0 +1,605 @@
+[
+  {
+    "slug": "brava",
+    "kind": "beach",
+    "name": "Praia Brava",
+    "region": "norte",
+    "center": [
+      -27.40045,
+      -48.41322
+    ],
+    "imaPoints": [
+      "b69da40b-bdd4-482f-b2fe-e0ed0ffebed2",
+      "f04b7b13-12d8-44ee-bd4c-907b94d912f5",
+      "988d8666-0cf7-47e3-941d-24581a601be2",
+      "f44ebce6-a54d-4108-bd1c-1c1cddbf33d5"
+    ],
+    "facingDeg": 75
+  },
+  {
+    "slug": "lagoinha-do-norte",
+    "kind": "beach",
+    "name": "Praia da Lagoinha do Norte",
+    "region": "norte",
+    "center": [
+      -27.38926,
+      -48.42465
+    ],
+    "imaPoints": [
+      "b8f23383-72dc-4379-9315-fd286a546e9d",
+      "972db02e-d0fd-48a3-960d-a6c6e91a7fd8"
+    ],
+    "facingDeg": 355
+  },
+  {
+    "slug": "ponta-das-canas",
+    "kind": "beach",
+    "name": "Praia de Ponta das Canas",
+    "region": "norte",
+    "center": [
+      -27.40448,
+      -48.4308
+    ],
+    "imaPoints": [
+      "a1cb59c5-6a81-4cb9-a927-b34a85f22b79",
+      "6c51c162-fcd3-4b98-a22b-ccd1026eea6a"
+    ],
+    "facingDeg": 260
+  },
+  {
+    "slug": "cachoeira-do-bom-jesus",
+    "kind": "beach",
+    "name": "Praia da Cachoeira do Bom Jesus",
+    "region": "norte",
+    "center": [
+      -27.42223,
+      -48.43829
+    ],
+    "imaPoints": [
+      "4c188a53-bc2d-4aeb-9015-04ea5c03a496",
+      "3908c5a7-1808-4eb3-b7bd-b75df6e443d7"
+    ],
+    "facingDeg": 330
+  },
+  {
+    "slug": "canasvieiras",
+    "kind": "beach",
+    "name": "Praia de Canasvieiras",
+    "region": "norte",
+    "center": [
+      -27.42724,
+      -48.4623
+    ],
+    "imaPoints": [
+      "afbc14fc-9076-42fa-ab75-39e4401257cc",
+      "b7ddde26-e2cd-447e-9c14-55a60dbff3c1",
+      "9a9817d2-9d83-48ae-b505-e302555de49f",
+      "9f4b4d6f-350d-4048-8eab-6078b0e86951",
+      "926e6f74-7512-4e16-8e03-26af0122b498",
+      "960c40cd-b60e-432a-bdef-f36dad9659f4",
+      "2ff8956e-582f-470c-a9e4-f8ef9528b28d",
+      "36cf0e35-e887-40eb-9326-414e167c9e2a"
+    ],
+    "facingDeg": 353
+  },
+  {
+    "slug": "canajure",
+    "kind": "beach",
+    "name": "Praia de Canajurê",
+    "region": "norte",
+    "center": [
+      -27.43169,
+      -48.4789
+    ],
+    "imaPoints": [
+      "cc56c6e9-3ac5-4862-a906-b7d265ba6757"
+    ],
+    "facingDeg": 293
+  },
+  {
+    "slug": "jurere",
+    "kind": "beach",
+    "name": "Praia de Jurerê",
+    "region": "norte",
+    "center": [
+      -27.43658,
+      -48.49334
+    ],
+    "imaPoints": [
+      "979c85bd-e880-4515-a980-40fbf41dd899",
+      "ab33a1d5-16ea-4596-bc17-33a57ec31f81",
+      "667d5157-5ea9-401a-83fb-68849ca0badd",
+      "d44aaa89-dd2a-4a4d-b3cb-1ae876177384"
+    ],
+    "facingDeg": 3
+  },
+  {
+    "slug": "jurere-internacional",
+    "kind": "beach",
+    "name": "Praia de Jurerê Internacional",
+    "region": "norte",
+    "center": [
+      -27.43576,
+      -48.50544
+    ],
+    "imaPoints": [
+      "2f31449b-858e-468c-85fd-143acba5d56c",
+      "7a337a14-328e-4564-9f9b-af38df2f4c11"
+    ],
+    "facingDeg": 19
+  },
+  {
+    "slug": "daniela",
+    "kind": "beach",
+    "name": "Praia da Daniela",
+    "region": "norte",
+    "center": [
+      -27.44617,
+      -48.52982
+    ],
+    "imaPoints": [
+      "e1d5bb8e-d19e-426a-b9a9-0bce665a1475",
+      "f5a7e386-ed0c-4504-9230-4e5ed6b91983"
+    ],
+    "facingDeg": 327
+  },
+  {
+    "slug": "forte",
+    "kind": "beach",
+    "name": "Praia do Forte",
+    "region": "norte",
+    "center": [
+      -27.43426,
+      -48.51968
+    ],
+    "imaPoints": [
+      "8fcc36d8-67f8-440b-aa0a-b51138d76a50"
+    ],
+    "facingDeg": 283
+  },
+  {
+    "slug": "ingleses",
+    "kind": "beach",
+    "name": "Praia dos Ingleses",
+    "region": "norte",
+    "center": [
+      -27.43254,
+      -48.39246
+    ],
+    "imaPoints": [
+      "3bc7cd7a-5915-4c8a-92d7-c08466e7f756",
+      "bc4a99d9-0b2b-4635-9938-8eac0836a1ae",
+      "98425a56-4e3c-4981-8306-3b805ceffab1",
+      "9ec116fc-b0de-45bf-8791-85deca2d2bbf",
+      "6f5d2828-2dca-4c4f-8e5d-29a8bb4f4328",
+      "4ed072cf-9ebe-4de7-ae0f-deca6c88e714",
+      "04108706-ae95-4c46-a7d9-8031d2a13e9c",
+      "8b75352f-52e9-4c6c-a2ee-48ff13c75652"
+    ],
+    "facingDeg": 46
+  },
+  {
+    "slug": "santinho",
+    "kind": "beach",
+    "name": "Praia do Santinho",
+    "region": "norte",
+    "center": [
+      -27.463,
+      -48.37685
+    ],
+    "imaPoints": [
+      "288f177c-2e63-42f5-8289-add204646178"
+    ],
+    "facingDeg": 97
+  },
+  {
+    "slug": "mocambique",
+    "kind": "beach",
+    "name": "Praia do Moçambique",
+    "region": "leste",
+    "center": [
+      -27.52305,
+      -48.41702
+    ],
+    "imaPoints": [
+      "90e90d70-8593-4d6a-a92d-e65ebaad1d7e"
+    ],
+    "facingDeg": 115
+  },
+  {
+    "slug": "barra-da-lagoa",
+    "kind": "beach",
+    "name": "Praia da Barra da Lagoa",
+    "region": "leste",
+    "center": [
+      -27.57293,
+      -48.42524
+    ],
+    "imaPoints": [
+      "e3c7e06b-28e5-4128-9446-2607f88b0c2a",
+      "ea06f5a6-6586-4f00-9f28-37d30404372f"
+    ],
+    "facingDeg": 34
+  },
+  {
+    "slug": "mole",
+    "kind": "beach",
+    "name": "Praia Mole",
+    "region": "leste",
+    "center": [
+      -27.60209,
+      -48.43284
+    ],
+    "imaPoints": [
+      "e966f94f-6936-4ea4-8ca1-c3a83b04ab82"
+    ],
+    "facingDeg": 122
+  },
+  {
+    "slug": "joaquina",
+    "kind": "beach",
+    "name": "Praia da Joaquina",
+    "region": "leste",
+    "center": [
+      -27.62863,
+      -48.4483
+    ],
+    "imaPoints": [
+      "b92ecc90-45d3-4988-9076-d253c2406ffa"
+    ],
+    "facingDeg": 140
+  },
+  {
+    "slug": "campeche",
+    "kind": "beach",
+    "name": "Praia do Campeche",
+    "region": "leste",
+    "center": [
+      -27.68498,
+      -48.48207
+    ],
+    "imaPoints": [
+      "58fbe2a9-d9ce-466f-94c3-5dbd46416ead",
+      "f40d3748-4815-424f-90b8-a4f752d13f14",
+      "643c2751-c528-438f-b8f6-1411ae8da1af",
+      "63d551b7-1f3c-4a1f-b5f3-a5c7bc9bcca7"
+    ],
+    "facingDeg": 116
+  },
+  {
+    "slug": "morro-das-pedras",
+    "kind": "beach",
+    "name": "Praia do Morro das Pedras",
+    "region": "sul",
+    "center": [
+      -27.71781,
+      -48.50381
+    ],
+    "imaPoints": [
+      "122b66fe-06fe-4285-93d6-11d65ca58935"
+    ],
+    "facingDeg": 97
+  },
+  {
+    "slug": "armacao",
+    "kind": "beach",
+    "name": "Praia da Armação do Pântano do Sul",
+    "region": "sul",
+    "center": [
+      -27.75072,
+      -48.50231
+    ],
+    "imaPoints": [
+      "fffa9607-f867-44be-b16c-dc0a5bee30cb",
+      "cfe6d584-49e3-4ee2-9f8c-797edf432ccf"
+    ],
+    "facingDeg": 45
+  },
+  {
+    "slug": "pantano-do-sul",
+    "kind": "beach",
+    "name": "Praia do Pântano do Sul",
+    "region": "sul",
+    "center": [
+      -27.78334,
+      -48.5168
+    ],
+    "imaPoints": [
+      "b80e1303-53ad-41d3-985d-b38df22f2742",
+      "60e34274-5bd9-4738-a2a8-afd4669245c2"
+    ],
+    "facingDeg": 179
+  },
+  {
+    "slug": "solidao",
+    "kind": "beach",
+    "name": "Praia da Solidão",
+    "region": "sul",
+    "center": [
+      -27.79494,
+      -48.53471
+    ],
+    "imaPoints": [
+      "95b388c9-393d-4c48-af51-df8263bbb2af"
+    ],
+    "facingDeg": 96
+  },
+  {
+    "slug": "santo-antonio-de-lisboa",
+    "kind": "beach",
+    "name": "Praia de Santo Antônio de Lisboa",
+    "region": "baia",
+    "center": [
+      -27.50643,
+      -48.52134
+    ],
+    "imaPoints": [
+      "1c1fc0e5-fc94-4c28-ada6-4a9faf6d58eb",
+      "e0f47a10-8030-4f1c-9afa-24e6626a5184"
+    ],
+    "facingDeg": 236
+  },
+  {
+    "slug": "sambaqui",
+    "kind": "beach",
+    "name": "Praia do Sambaqui",
+    "region": "baia",
+    "center": [
+      -27.49185,
+      -48.5316
+    ],
+    "imaPoints": [
+      "44327d08-10f5-4d21-aade-c115e85e6c90",
+      "ade31445-d36f-4ad5-9754-0b5452f7e1ca"
+    ],
+    "facingDeg": 232
+  },
+  {
+    "slug": "cacupe",
+    "kind": "beach",
+    "name": "Praia do Cacupé",
+    "region": "baia",
+    "center": [
+      -27.53768,
+      -48.52468
+    ],
+    "imaPoints": [
+      "8c501a29-e887-4d33-b18d-368ead7bfc5d",
+      "bb1f0bd7-1119-4669-9f2c-5c9004692e0b"
+    ],
+    "facingDeg": 255
+  },
+  {
+    "slug": "beira-mar-norte",
+    "kind": "beach",
+    "name": "Beira-Mar Norte",
+    "region": "baia",
+    "center": [
+      -27.58503,
+      -48.54984
+    ],
+    "imaPoints": [
+      "98907aa6-718b-4403-a332-c746dbe19727",
+      "c66475b7-fac4-49e8-9c91-c2c0e158418a",
+      "288c4fae-5e1e-4469-b945-1ffae1febcd6"
+    ],
+    "facingDeg": 330
+  },
+  {
+    "slug": "jose-mendes",
+    "kind": "beach",
+    "name": "Praia do José Mendes",
+    "region": "baia",
+    "center": [
+      -27.61308,
+      -48.54699
+    ],
+    "imaPoints": [
+      "5a344c6f-c8e3-4c56-bcc6-ee906de442c2"
+    ],
+    "facingDeg": 221
+  },
+  {
+    "slug": "saudade",
+    "kind": "beach",
+    "name": "Praia da Saudade",
+    "region": "baia",
+    "center": [
+      -27.61077,
+      -48.57937
+    ],
+    "imaPoints": [
+      "3c81aff7-80bc-4838-9a78-73550c75319d"
+    ],
+    "facingDeg": 159
+  },
+  {
+    "slug": "matadouro",
+    "kind": "beach",
+    "name": "Praia do Matadouro",
+    "region": "baia",
+    "center": [
+      -27.58603,
+      -48.57722
+    ],
+    "imaPoints": [
+      "e74ed25b-0a10-473b-9970-b37663b7cc40"
+    ],
+    "facingDeg": 72
+  },
+  {
+    "slug": "balneario",
+    "kind": "beach",
+    "name": "Praia do Balneário",
+    "region": "baia",
+    "center": [
+      -27.57789,
+      -48.57865
+    ],
+    "imaPoints": [
+      "0ab5e099-fa3d-49d0-8b61-0ea08496f124"
+    ],
+    "facingDeg": 35
+  },
+  {
+    "slug": "jardim-atlantico",
+    "kind": "beach",
+    "name": "Praia do Jardim Atlântico",
+    "region": "baia",
+    "center": [
+      -27.57396,
+      -48.59741
+    ],
+    "imaPoints": [
+      "a09f25d9-6b6f-4b80-908e-e0b0db7dfca9"
+    ],
+    "facingDeg": 22
+  },
+  {
+    "slug": "palmeiras",
+    "kind": "beach",
+    "name": "Praia das Palmeiras",
+    "region": "baia",
+    "center": [
+      -27.61601,
+      -48.59474
+    ],
+    "imaPoints": [
+      "63420be8-b882-4d66-b746-0b119ec5d1b1"
+    ],
+    "facingDeg": 204
+  },
+  {
+    "slug": "bom-abrigo",
+    "kind": "beach",
+    "name": "Praia do Bom Abrigo",
+    "region": "baia",
+    "center": [
+      -27.61215,
+      -48.59681
+    ],
+    "imaPoints": [
+      "fa04b923-2b2c-4186-ae53-2d36c6741c94"
+    ],
+    "facingDeg": 273
+  },
+  {
+    "slug": "meio",
+    "kind": "beach",
+    "name": "Praia do Meio",
+    "region": "baia",
+    "center": [
+      -27.6136,
+      -48.58543
+    ],
+    "imaPoints": [
+      "8a76ecfb-44b2-41b3-89fc-e3b58d84365d"
+    ],
+    "facingDeg": 132
+  },
+  {
+    "slug": "itaguacu",
+    "kind": "beach",
+    "name": "Praia do Itaguaçu",
+    "region": "baia",
+    "center": [
+      -27.6166,
+      -48.5911
+    ],
+    "imaPoints": [
+      "508380ee-d5ae-44f7-b635-cf4fcd4b1e9f"
+    ],
+    "facingDeg": 207
+  },
+  {
+    "slug": "base-aerea",
+    "kind": "beach",
+    "name": "Praia da Base Aérea",
+    "region": "baia",
+    "center": [
+      -27.67663,
+      -48.56804
+    ],
+    "imaPoints": [
+      "9625ad0b-4127-4b71-960a-5f0c31df78e8"
+    ],
+    "facingDeg": 241
+  },
+  {
+    "slug": "tapera",
+    "kind": "beach",
+    "name": "Praia da Tapera",
+    "region": "baia",
+    "center": [
+      -27.68862,
+      -48.56827
+    ],
+    "imaPoints": [
+      "733b656c-7ebe-42b0-b180-c24494397268"
+    ],
+    "facingDeg": 238
+  },
+  {
+    "slug": "ribeirao-da-ilha",
+    "kind": "beach",
+    "name": "Praia do Ribeirão da Ilha",
+    "region": "baia",
+    "center": [
+      -27.71939,
+      -48.56423
+    ],
+    "imaPoints": [
+      "fc163278-2180-4046-9b0e-2407830cf08d"
+    ],
+    "facingDeg": 277
+  },
+  {
+    "slug": "caiacangacu",
+    "kind": "beach",
+    "name": "Praia da Caiacangaçú",
+    "region": "baia",
+    "center": [
+      -27.76003,
+      -48.57267
+    ],
+    "imaPoints": [
+      "dd58a0c1-eb7a-45f8-96af-50ad1862cc83"
+    ],
+    "facingDeg": 332
+  },
+  {
+    "slug": "lagoa-da-conceicao",
+    "kind": "lagoon",
+    "name": "Lagoa da Conceição",
+    "region": "lagoa",
+    "center": [
+      -27.61225,
+      -48.46154
+    ],
+    "imaPoints": [
+      "a272b677-da5c-4ec0-85a1-1073e9ab9657",
+      "baa82159-ca26-491c-ad67-eab62fe743be",
+      "8aae1185-2b79-4105-aa77-fef316f5d153",
+      "1494ae2d-8307-40d2-901c-fbbeb7770ffc",
+      "b5496e45-13cd-4b84-b63f-d0ee27fb2b96",
+      "a86dd6f0-ac3a-44ae-805e-fcfee962e8f1",
+      "5fb54e16-6684-4431-a390-b09d57e6f69c",
+      "08bebfde-9d33-4a9f-87d3-4e4f0b983662",
+      "b9419cd1-fb31-4a89-972b-63d60ed26aaf"
+    ]
+  },
+  {
+    "slug": "lagoa-do-peri",
+    "kind": "lagoon",
+    "name": "Lagoa do Peri",
+    "region": "lagoa",
+    "center": [
+      -27.72668,
+      -48.50789
+    ],
+    "imaPoints": [
+      "c1734273-508a-4f99-9e70-6546d5269989",
+      "3eac57d1-b425-44a5-8e3d-47e31401bd6d"
+    ]
+  }
+]
