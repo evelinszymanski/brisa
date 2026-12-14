@@ -9,6 +9,8 @@ export const routing = defineRouting({
   locales: ["pt", "en", "es"],
   defaultLocale: "pt",
   localePrefix: "always",
+  // hreflang is already emitted in the page metadata (lib/seo.ts) using SITE_URL; the Link header would use the request host and conflict with it.
+  alternateLinks: false,
   pathnames: {
     "/": "/",
     "/praias": { pt: "/praias", en: "/beaches", es: "/playas" },
