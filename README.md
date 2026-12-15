@@ -1,6 +1,6 @@
 # Brisa: how are Florianópolis' beaches today?
 
-#### Video Demo: <URL HERE>
+#### Video Demo: https://youtu.be/j4bDAfvMT7g
 
 #### Description:
 
